@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+data/raw/
+techmap-jobs-dump-2021-09.json
+archive.zip
+JobPilot_Final_Submission.zip
+*.log

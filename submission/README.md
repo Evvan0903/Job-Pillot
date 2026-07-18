@@ -1,0 +1,147 @@
+# JobPilot: Smart Job Matcher
+
+JobPilot is a BAX-423 Option B final project built with Streamlit. It matches a resume/profile to job postings using ingestion, schema normalization, skill extraction, embedding retrieval, multi-stage ranking, adaptive feedback learning, analytics, tailored resume drafting, and downloadable top jobs.
+
+## Data Modes
+
+JobPilot now separates current jobs from benchmark data:
+
+- **Fresh Jobs Mode**: uses Greenhouse Job Board API postings as the main candidate pool. These are company-direct, current postings with real clickable apply links.
+- **Offline Benchmark Mode**: uses `data/kaggle_jobs.csv` when present, otherwise the bundled offline sample. These records are for benchmark, analytics, persona tests, and fallback. They may not have live apply links.
+- **Hybrid Mode**: combines Greenhouse and Kaggle/offline rows, deduplicates them, and labels every recommendation as Greenhouse Live or Kaggle Offline.
+
+The app never creates fake apply links. If a job has no valid `apply_url`, the card says it is an offline dataset record.
+
+## Architecture
+
+```text
+Kaggle offline corpus + Greenhouse live postings
+-> schema normalization
+-> deduplication
+-> resume/profile extraction
+-> skill extraction
+-> embedding or TF-IDF retrieval
+-> hard filters
+-> weighted ranking
+-> feedback learning
+-> tailored resume draft
+-> CSV/Excel download
+```
+
+Core BAX-423 techniques:
+
+- Embedding-based candidate retrieval, with TF-IDF fallback for fast demos.
+- Multi-stage ranking pipeline with hard filters, weighted scoring, diversity handling, and explanations.
+- Adaptive learning from accept/reject/skip feedback.
+- Streaming-style live ingestion through Greenhouse company-board micro-batches.
+
+## Setup
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+## Run Locally
+
+```bash
+streamlit run app.py
+```
+
+By default, retrieval uses a fast local TF-IDF cosine index. This keeps the public Streamlit deployment lightweight and reliable. To use MiniLM sentence-transformers when network/model download is available, add `sentence-transformers>=2.7` to `requirements.txt`, then run:
+
+```bash
+JOBPILOT_USE_SENTENCE_TRANSFORMERS=1 streamlit run app.py
+```
+
+## Kaggle Offline Corpus
+
+Place your Kaggle dataset here:
+
+```text
+data/kaggle_jobs.csv
+```
+
+The loader maps common URL columns such as `job_link`, `job_url`, `apply_link`, `application_url`, `url`, `posting_url`, and `job_posting_url`. If none exists, `apply_url` is blank and `link_status` is `offline_only`.
+
+Use **Offline Benchmark Mode** for reproducible analytics, persona tests, benchmark ranking, and fallback demos.
+
+## How to Fetch Live Greenhouse Jobs From the App
+
+Greenhouse needs a board token, not just a company name. JobPilot lets you add companies directly inside the UI.
+
+1. Open the **Live Company Jobs** tab.
+2. Paste one Greenhouse board token, board URL, or company name per line.
+
+Examples:
+
+```text
+stripe
+databricks
+https://boards.greenhouse.io/airbnb
+Scale AI
+```
+
+3. Click **Add Companies**.
+4. Click **Fetch Live Jobs**.
+5. Switch the sidebar mode to **Fresh Jobs Mode**.
+6. Go to **Upload CV / Profile**, upload or paste your resume, save the profile, and run matching.
+
+Saved companies are stored in:
+
+```text
+data/company_tokens.csv
+```
+
+The app calls:
+
+```text
+https://boards-api.greenhouse.io/v1/boards/{board_token}/jobs?content=true
+```
+
+Live job results are saved to:
+
+```text
+data/greenhouse_jobs.csv
+```
+
+If one company token fails or returns 404, the app logs it in the failed-token list and continues with the companies that worked.
+
+## App Tabs
+
+- **Data**: load Kaggle/offline benchmark data and preview the selected candidate pool.
+- **Live Company Jobs**: add Greenhouse board tokens or URLs, fetch current company-direct postings, and view failed tokens.
+- **Upload CV / Profile**: upload PDF or paste resume text, extract skills, choose target roles, salary, locations, and dealbreakers.
+- **Recommendations**: run matching, view polished job cards, explanations, feedback controls, apply links, and resume generation.
+- **Analytics**: top skills, companies, locations, seniority, source mix, role categories, and salary distribution.
+- **Adaptive Learning**: feedback log, learned weights, and 50-round Precision@10 simulation.
+- **Persona Tests**: Aisha, Marcus, Priya, and Kenji benchmark profiles with pass/fail checks.
+- **Download**: export top jobs as CSV or Excel with `apply_url` and `link_status`.
+
+## Deployment
+
+The final project rubric requires a public URL at grading time. See `DEPLOYMENT.md` for the full checklist.
+
+Recommended Streamlit Community Cloud deployment:
+
+1. Push the contents of the `submission/` folder to a GitHub repository.
+2. Create a Streamlit Community Cloud app from that repository.
+3. Set the main file to `app.py`.
+4. Deploy the app.
+5. Paste the public URL into `PUBLIC_URL.txt`.
+6. Keep the public URL accessible until grading is complete.
+
+Google Cloud Run:
+
+1. Add a Dockerfile that installs `requirements.txt`.
+2. Expose Streamlit on `$PORT`.
+3. Deploy with `gcloud run deploy`.
+
+## Known Limitations
+
+- Kaggle/offline jobs are not guaranteed to be current.
+- Salary extraction is conservative and leaves unclear salaries blank.
+- Visa sponsorship and company-size inference are approximate.
+- Resume generation is deterministic and must be reviewed before submission.
+- Greenhouse board tokens can change or fail; failures are logged rather than crashing the app.
