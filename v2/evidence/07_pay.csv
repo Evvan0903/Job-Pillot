@@ -1,0 +1,6 @@
+board,pay_currency,pay_period,pay_type,n,median_midpoint
+anthropic,USD,annual,base,543,352500.0
+coinbase,USD,annual,base,160,202482.5
+figma,USD,annual,base,90,232500.0
+airbnb,USD,annual,base,83,220500.0
+samsara,USD,annual,base,66,169487.5

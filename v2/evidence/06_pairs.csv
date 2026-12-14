@@ -1,0 +1,21 @@
+skill_a,skill_b,n,bay_area
+Python,SQL,144,57
+SQL,statistics,92,37
+Python,statistics,91,38
+Python,R,74,32
+Python,machine learning,71,36
+R,SQL,71,29
+machine learning,statistics,60,32
+SQL,machine learning,59,26
+R,statistics,53,24
+R,machine learning,39,21
+SQL,dbt,38,18
+Python,dbt,34,13
+Python,Spark,32,15
+A/B testing,Python,29,10
+SQL,Tableau,29,6
+SQL,forecasting,29,16
+Spark,statistics,26,12
+A/B testing,SQL,25,7
+SQL,Spark,25,11
+A/B testing,statistics,24,9

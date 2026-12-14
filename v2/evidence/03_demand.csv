@@ -1,0 +1,30 @@
+skill,n,pct,bay_area
+SQL,185,56.75,71
+Python,178,54.60,75
+statistics,108,33.13,48
+machine learning,93,28.53,47
+R,75,23.01,33
+dbt,44,13.50,18
+Spark,42,12.88,19
+forecasting,37,11.35,18
+A/B testing,33,10.12,13
+Tableau,31,9.51,6
+LLM,26,7.98,13
+Looker,23,7.06,8
+AWS,21,6.44,4
+Excel,20,6.13,8
+PyTorch,19,5.83,8
+ETL,17,5.21,6
+Kubernetes,17,5.21,3
+Java,16,4.91,9
+Azure,14,4.29,1
+TensorFlow,14,4.29,5
+scikit-learn,11,3.37,3
+C++,9,2.76,6
+data pipeline,9,2.76,3
+Kafka,4,1.23,2
+Power BI,4,1.23,2
+GCP,3,0.92,2
+NLP,3,0.92,2
+Docker,2,0.61,0
+PySpark,1,0.31,0

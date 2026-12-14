@@ -1,0 +1,13 @@
+profile,model,returned,unique_companies,eligible,latency_ms,retrieval_ms
+Aisha,Rules,10,6,23,3.367,20.818
+Aisha,TF-IDF,10,6,23,0.594,20.818
+Aisha,Hybrid,10,7,23,8.15,20.818
+Marcus,Rules,10,7,18,2.947,16.973
+Marcus,TF-IDF,10,7,18,0.444,16.973
+Marcus,Hybrid,10,8,18,7.249,16.973
+Priya,Rules,6,3,6,1.613,17.032
+Priya,TF-IDF,6,3,6,0.453,17.032
+Priya,Hybrid,6,3,6,3.942,17.032
+Kenji,Rules,6,2,6,1.476,16.795
+Kenji,TF-IDF,6,2,6,0.575,16.795
+Kenji,Hybrid,6,2,6,3.531,16.795

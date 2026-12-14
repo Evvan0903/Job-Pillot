@@ -194,7 +194,7 @@ with st.sidebar:
         help="Live mode uses company-direct Greenhouse postings. Offline data is for demos and model evaluation only.",
     )
     st.divider()
-    st.caption("Only live jobs with verified official links are shown as ready to apply.")
+    st.caption("Saved links may expire. Check availability on the employer site.")
 
 render_hero("JobPilot AI Career Copilot", "Upload one resume, match with jobs, tailor your application, and track every submission")
 render_source_metrics()
@@ -304,7 +304,7 @@ with workflow_tab:
 
     with step_match:
         source_note = {
-            MODE_FRESH: "You are searching live company-direct jobs.",
+            MODE_FRESH: "Searching saved company postings. Check dates and confirm availability at the source.",
             MODE_OFFLINE: "You are using offline demo data. These jobs may no longer be open.",
             MODE_HYBRID: "You are searching a mix of live jobs and offline demo data. Check each source label.",
         }[st.session_state.selected_mode]
@@ -711,6 +711,7 @@ with tabs[4]:
 
 with tabs[5]:
     st.subheader("Adaptive Learning")
+    st.caption("Simulation only. Rule-derived labels measure self-agreement, not independent relevance. Fresh mode uses demo jobs here.")
     st.markdown(
         '<div class="jp-soft-card">Accepted jobs increase similar skill, title, and company weights. '
         'Rejected jobs decrease them. Skipped jobs apply a small penalty.</div>',
@@ -727,11 +728,11 @@ with tabs[5]:
         pool = get_candidate_pool(MODE_OFFLINE) if st.session_state.selected_mode == MODE_FRESH else get_candidate_pool(st.session_state.selected_mode)
         result = simulate_feedback_rounds(pool, st.session_state.profile, rounds=50)
         c1, c2, c3 = st.columns(3)
-        c1.metric("Before Precision@10", f"{result['before_precision_at_10']:.2f}")
-        c2.metric("After Precision@10", f"{result['after_precision_at_10']:.2f}")
+        c1.metric("Before proxy P@10", f"{result['before_precision_at_10']:.2f}")
+        c2.metric("After proxy P@10", f"{result['after_precision_at_10']:.2f}")
         c3.metric("Rounds", result["rounds"])
         progress_df = pd.DataFrame(
-            {"round": [0, result["rounds"]], "Precision@10": [result["before_precision_at_10"], result["after_precision_at_10"]]}
+            {"round": [0, result["rounds"]], "Proxy P@10": [result["before_precision_at_10"], result["after_precision_at_10"]]}
         ).set_index("round")
         st.line_chart(progress_df)
 

@@ -22,7 +22,12 @@ def deduplicate_jobs(df: pd.DataFrame, fuzzy_threshold: float = 0.94, fuzzy_limi
         ),
         axis=1,
     )
-    data = data.drop_duplicates("job_hash").reset_index(drop=True)
+    # Stable board-qualified IDs survive hash changes. Distinct IDs are separate openings.
+    ids = data.get("job_id", pd.Series("", index=data.index)).fillna("").astype(str)
+    stable = ids.str.fullmatch(r"greenhouse-.+-[0-9]+")
+    identity = data["job_hash"].where(~stable, ids)
+    data = data.loc[~identity.duplicated()].reset_index(drop=True)
+    protected = set(ids[stable])
 
     if len(data) > fuzzy_limit:
         report = {"before": before, "after_exact": len(data), "after_fuzzy": len(data), "fuzzy_dropped": 0, "fuzzy_skipped": True}
@@ -32,6 +37,9 @@ def deduplicate_jobs(df: pd.DataFrame, fuzzy_threshold: float = 0.94, fuzzy_limi
     seen_keys: list[str] = []
     fuzzy_dropped = 0
     for idx, row in data.iterrows():
+        if row.get("job_id") in protected:
+            keep_indices.append(idx)
+            continue
         key = f"{row.get('company','')} {row.get('title','')} {row.get('location','')}".lower()
         if any(SequenceMatcher(None, key, old).ratio() >= fuzzy_threshold for old in seen_keys):
             fuzzy_dropped += 1

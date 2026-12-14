@@ -1,0 +1,11 @@
+profile,reason,n,reason_rank
+Aisha,senior/staff title excluded,66,1
+Aisha,requires N+ years,9,2
+Aisha,defense/military excluded,2,3
+Kenji,visa sponsorship risk,42,1
+Kenji,requires N+ years,41,2
+Kenji,contract/temp employment excluded,11,3
+Marcus,requires N+ years,78,1
+Marcus,contract/temp employment excluded,4,2
+Priya,small company excluded,65,1
+Priya,requires N+ years,29,2

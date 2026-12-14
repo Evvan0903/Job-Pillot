@@ -1,0 +1,13 @@
+{
+  "catalog": 10282,
+  "index_fit_ms": 4537.08,
+  "pairs": 65,
+  "features": 400,
+  "profiles": 4,
+  "sample_size_per_arm": 3841,
+  "unique_jobs": {
+    "Hybrid": 29,
+    "Rules": 30,
+    "TF-IDF": 30
+  }
+}

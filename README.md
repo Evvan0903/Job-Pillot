@@ -1,4 +1,13 @@
-# JobPilot: Smart Job Matcher
+# JobPilot V2.0 | Data analytics and recommendation evaluation
+
+[Technical report and setup](v2/README.md) · [SQL](v2/analysis.sql) · [Results](v2/evidence) · [Ranking evaluation](v2/ML.md) · [BI guide](v2/BI.md)
+
+The December 2026 analysis covers 10,282 distinct postings from 52 employer boards. A PostgreSQL pipeline links jobs to skills and tracks ingestion runs. The offline comparison tests three rerankers and a fallback for underfilled lists. Independent relevance labels remain pending.
+
+The original app below uses its own CSV files. Its saved June postings may have expired and the legacy feedback simulation measures rule agreement only.
+
+## Original matching app
+
 
 JobPilot is a Streamlit job-search copilot. A candidate can upload one PDF or DOCX resume, build a reusable profile, match against company-direct jobs, generate a job-specific resume and cover letter, download a complete application package, and track the application through offer or rejection.
 

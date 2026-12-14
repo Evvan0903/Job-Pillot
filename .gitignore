@@ -10,3 +10,10 @@ techmap-jobs-dump-2021-09.json
 archive.zip
 JobPilot_Final_Submission.zip
 *.log
+
+# Local V2 artifacts
+.deps/
+.pgbin/
+.local/
+out/
+data/applications.csv
