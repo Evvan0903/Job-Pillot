@@ -1,0 +1,233 @@
+{
+  "total": {
+    "pairs": 41308,
+    "candidates": 26101,
+    "jobs": 4116,
+    "positive": 7163,
+    "first": "2018-03-05",
+    "last": "2025-03-27"
+  },
+  "train": {
+    "pairs": 26095,
+    "candidates": 16841,
+    "jobs": 3185,
+    "positive": 4824,
+    "first": "2018-03-05",
+    "last": "2023-07-12"
+  },
+  "test": {
+    "pairs": 11481,
+    "candidates": 9260,
+    "jobs": 825,
+    "positive": 1527,
+    "first": "2023-07-13",
+    "last": "2025-03-27"
+  },
+  "purged": 3732,
+  "features": 12,
+  "cv_sizes": [
+    [
+      16486,
+      5219
+    ],
+    [
+      16408,
+      5219
+    ],
+    [
+      16513,
+      5219
+    ],
+    [
+      16580,
+      5219
+    ],
+    [
+      16752,
+      5219
+    ]
+  ],
+  "diagnostics": {
+    "train": {
+      "skills_available": {
+        "0": {
+          "size": 1553,
+          "mean": 0.23567289117836446
+        },
+        "1": {
+          "size": 24542,
+          "mean": 0.18164778746638416
+        }
+      },
+      "job_category_available": {
+        "0": {
+          "size": 23314,
+          "mean": 0.19027193960710304
+        },
+        "1": {
+          "size": 2781,
+          "mean": 0.13951815893563466
+        }
+      },
+      "expertise_area_available": {
+        "0": {
+          "size": 8657,
+          "mean": 0.2205151900196373
+        },
+        "1": {
+          "size": 17438,
+          "mean": 0.16716366555797682
+        }
+      },
+      "contract_type_available": {
+        "0": {
+          "size": 1469,
+          "mean": 0.21783526208304968
+        },
+        "1": {
+          "size": 24626,
+          "mean": 0.18289612604564282
+        }
+      }
+    },
+    "test": {
+      "skills_available": {
+        "0": {
+          "size": 2865,
+          "mean": 0.0568935427574171
+        },
+        "1": {
+          "size": 8616,
+          "mean": 0.1583101207056639
+        }
+      },
+      "job_category_available": {
+        "0": {
+          "size": 4209,
+          "mean": 0.07911617961511047
+        },
+        "1": {
+          "size": 7272,
+          "mean": 0.16419141914191418
+        }
+      },
+      "expertise_area_available": {
+        "0": {
+          "size": 2254,
+          "mean": 0.024401064773735583
+        },
+        "1": {
+          "size": 9227,
+          "mean": 0.15953180882193563
+        }
+      },
+      "contract_type_available": {
+        "0": {
+          "size": 2235,
+          "mean": 0.028187919463087248
+        },
+        "1": {
+          "size": 9246,
+          "mean": 0.1583387410772226
+        }
+      }
+    }
+  },
+  "median_mixed_size": 2.0,
+  "coverage": {
+    "precision": 0.17097097097097097,
+    "recall": 0.5592665356908972,
+    "f1": 0.26188285801901257,
+    "auc": 0.5839630473064111,
+    "threshold": 0.5,
+    "tn": 5813,
+    "fp": 4141,
+    "fn": 673,
+    "tp": 854,
+    "mixed_candidates": 314,
+    "ndcg10": 0.8013184878681834
+  },
+  "logistic": {
+    "params": {
+      "logisticregression__C": 10
+    },
+    "cv_auc": 0.5549730536146131,
+    "importance": {
+      "expertise_area_jaccard": 0.007562844092649323,
+      "contract_type_jaccard": 0.004356082511313619,
+      "job_category_coverage": 0.0025770147129973607,
+      "skills_jaccard": 0.0013649098886968746,
+      "skills_coverage": -0.006593585239975597,
+      "job_category_available": -0.010715052173857053,
+      "expertise_area_available": -0.011336088377196584,
+      "expertise_area_coverage": -0.012588266207922572,
+      "skills_available": -0.015754231087100234,
+      "contract_type_coverage": -0.017276597430038065,
+      "contract_type_available": -0.02190571060407679,
+      "job_category_jaccard": -0.03561786312650509
+    },
+    "precision": 0.11756740120645082,
+    "recall": 0.6254092992796333,
+    "f1": 0.19792746113989637,
+    "auc": 0.3912496830541644,
+    "threshold": 0.13803488849134063,
+    "tn": 2786,
+    "fp": 7168,
+    "fn": 572,
+    "tp": 955,
+    "mixed_candidates": 314,
+    "ndcg10": 0.7874114640354398,
+    "skills_available_0": {
+      "n": 2865,
+      "f1": 0.10494852208568582,
+      "positive_rate": 0.0568935427574171
+    },
+    "skills_available_1": {
+      "n": 8616,
+      "f1": 0.24009640006025004,
+      "positive_rate": 0.1583101207056639
+    }
+  },
+  "xgboost": {
+    "params": {
+      "max_depth": 2,
+      "n_estimators": 150
+    },
+    "cv_auc": 0.5592450907366479,
+    "importance": {
+      "expertise_area_jaccard": 0.017801559735358952,
+      "skills_coverage": 0.009106980519031938,
+      "contract_type_jaccard": 0.006510518127985998,
+      "job_category_coverage": 0.0026153376915606153,
+      "expertise_area_coverage": -0.002015367613089636,
+      "skills_jaccard": -0.002283779781230744,
+      "contract_type_coverage": -0.0024823882064438085,
+      "contract_type_available": -0.003822797705068748,
+      "job_category_available": -0.0038658970754665957,
+      "skills_available": -0.0040965060101615155,
+      "job_category_jaccard": -0.011130604842524493,
+      "expertise_area_available": -0.03508150590292296
+    },
+    "precision": 0.11264098432693716,
+    "recall": 0.5036018336607727,
+    "f1": 0.18410342350969594,
+    "auc": 0.4148326572041476,
+    "threshold": 0.15161249041557312,
+    "tn": 3896,
+    "fp": 6058,
+    "fn": 758,
+    "tp": 769,
+    "mixed_candidates": 314,
+    "ndcg10": 0.7780660210855139,
+    "skills_available_0": {
+      "n": 2865,
+      "f1": 0.07591014717273431,
+      "positive_rate": 0.0568935427574171
+    },
+    "skills_available_1": {
+      "n": 8616,
+      "f1": 0.2325017325017325,
+      "positive_rate": 0.1583101207056639
+    }
+  }
+}

@@ -1,4 +1,10 @@
-# JobPilot V2.0 | Data analytics and recommendation evaluation
+# JobPilot V2.1 | Recruitment Intelligence & Predictive Analytics
+
+[Final methods and results](v21/README.md) · [Model comparison](v21/benchmark21.json) · [Statistics](v21/stats21.json) · [Tableau handoff](v21/Tableau21.csv) · [Tests](v21/tests.txt)
+
+The JobPilot market study covers 10,282 postings from 52 boards. Across 326 analytics and data science postings, the SQL–Python mention gap was +2.15 percentage points (employer bootstrap 95% interval −4.86 to +8.83). A separate French JTH research benchmark evaluated logistic regression and XGBoost on 11,481 held-out candidate–vacancy pairs. The simple baseline led on ROC-AUC. No independent JobPilot relevance accuracy or online lift has been measured.
+
+## V2.0 | Data analytics and recommendation evaluation
 
 [Technical report and setup](v2/README.md) · [SQL](v2/analysis.sql) · [Results](v2/evidence) · [Ranking evaluation](v2/ML.md) · [BI guide](v2/BI.md)
 

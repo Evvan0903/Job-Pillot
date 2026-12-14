@@ -1,0 +1,33 @@
+Panel,Label,Value,Unit
+Market,Other,9166.0,Postings
+Market,ML/AI,720.0,Postings
+Market,Analytics/BI,188.0,Postings
+Market,Data Science,138.0,Postings
+Market,Data/ML Engineering,70.0,Postings
+Skills,Python,2296.0,Postings
+Skills,AWS,1759.0,Postings
+Skills,SQL,1420.0,Postings
+Skills,Excel,1361.0,Postings
+Skills,machine learning,1266.0,Postings
+Skills,Azure,1212.0,Postings
+Skills,Kubernetes,981.0,Postings
+Skills,Java,968.0,Postings
+Skills,forecasting,955.0,Postings
+Skills,LLM,942.0,Postings
+Geography,Other,3891.0,Postings
+Geography,Other US,2813.0,Postings
+Geography,Bay Area,2775.0,Postings
+Geography,Remote/unspecified,803.0,Postings
+Seniority,unknown,3944.0,Postings
+Seniority,senior,2702.0,Postings
+Seniority,manager,1933.0,Postings
+Seniority,staff,995.0,Postings
+Seniority,principal,304.0,Postings
+Seniority,entry,244.0,Postings
+Seniority,associate,158.0,Postings
+Seniority,junior,2.0,Postings
+Salary,airbnb (n=83),220500.0,USD median midpoint
+Salary,anthropic (n=543),352500.0,USD median midpoint
+Salary,coinbase (n=160),202482.5,USD median midpoint
+Salary,figma (n=90),232500.0,USD median midpoint
+Salary,samsara (n=66),169487.5,USD median midpoint
