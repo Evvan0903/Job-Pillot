@@ -1,0 +1,57 @@
+run,node,status,message,seconds
+first,model.jobpilot22.stg_traces,success,CREATE VIEW,0.0275
+first,test.jobpilot22.not_null_stg_traces_trace.d14f522033,pass,,0.0204
+first,test.jobpilot22.unique_stg_traces_trace.101df9cbeb,pass,,0.0287
+first,model.jobpilot22.int_path,success,CREATE VIEW,0.0186
+first,model.jobpilot22.dim_vacancy,success,SELECT 4116,0.0357
+first,model.jobpilot22.dim_candidate,success,SELECT 26101,0.0365
+first,model.jobpilot22.dim_month,success,SELECT 86,0.035
+first,test.jobpilot22.not_null_dim_vacancy_vacancy.682ea8f8c3,pass,,0.0178
+first,test.jobpilot22.unique_dim_vacancy_vacancy.da96a31660,pass,,0.0107
+first,test.jobpilot22.not_null_dim_candidate_candidate.2cb358c902,pass,,0.0087
+first,test.jobpilot22.not_null_dim_month_month_start.e53bc80914,pass,,0.0113
+first,test.jobpilot22.unique_dim_candidate_candidate.9eea7ff873,pass,,0.0144
+first,test.jobpilot22.unique_dim_month_month_start.17b1abef59,pass,,0.0058
+first,model.jobpilot22.fct_process,success,SELECT 42288,0.0593
+first,test.jobpilot22.not_null_fct_process_trace.5cbe4f06d6,pass,,0.0114
+first,test.jobpilot22.reconcile,pass,,0.0168
+first,test.jobpilot22.relationships_fct_process_candidate__candidate__ref_dim_candidate_.aadab3d950,pass,,0.0171
+first,test.jobpilot22.relationships_fct_process_month_start__month_start__ref_dim_month_.89f3b3692e,pass,,0.0158
+first,test.jobpilot22.relationships_fct_process_vacancy__vacancy__ref_dim_vacancy_.d9a6acbd0d,pass,,0.0123
+first,test.jobpilot22.unique_fct_process_trace.47de3560b0,pass,,0.014
+first,model.jobpilot22.mart_activity,success,CREATE VIEW,0.0176
+first,model.jobpilot22.mart_cohort,success,CREATE VIEW,0.0191
+first,model.jobpilot22.mart_funnel,success,CREATE VIEW,0.02
+first,test.jobpilot22.unique_mart_cohort_month_start.2aa9c69c43,pass,,0.0132
+first,test.jobpilot22.unique_mart_activity_candidate.2c2816c459,pass,,0.0313
+first,test.jobpilot22.not_null_mart_funnel_step.83f414be5b,pass,,0.0529
+first,test.jobpilot22.paths,pass,,0.055
+first,test.jobpilot22.unique_mart_funnel_step.1438848ded,pass,,0.0527
+replay,model.jobpilot22.stg_traces,success,CREATE VIEW,0.0286
+replay,test.jobpilot22.not_null_stg_traces_trace.d14f522033,pass,,0.0224
+replay,test.jobpilot22.unique_stg_traces_trace.101df9cbeb,pass,,0.0229
+replay,model.jobpilot22.int_path,success,CREATE VIEW,0.0244
+replay,model.jobpilot22.dim_vacancy,success,SELECT 4116,0.0502
+replay,model.jobpilot22.dim_candidate,success,SELECT 26101,0.0516
+replay,model.jobpilot22.dim_month,success,SELECT 86,0.0413
+replay,test.jobpilot22.not_null_dim_vacancy_vacancy.682ea8f8c3,pass,,0.0191
+replay,test.jobpilot22.unique_dim_vacancy_vacancy.da96a31660,pass,,0.0145
+replay,test.jobpilot22.not_null_dim_candidate_candidate.2cb358c902,pass,,0.0195
+replay,model.jobpilot22.fct_process,success,INSERT 0 0,0.0557
+replay,test.jobpilot22.unique_dim_candidate_candidate.9eea7ff873,pass,,0.0183
+replay,test.jobpilot22.not_null_dim_month_month_start.e53bc80914,pass,,0.0114
+replay,test.jobpilot22.unique_dim_month_month_start.17b1abef59,pass,,0.0123
+replay,test.jobpilot22.not_null_fct_process_trace.5cbe4f06d6,pass,,0.0137
+replay,test.jobpilot22.reconcile,pass,,0.015
+replay,test.jobpilot22.relationships_fct_process_candidate__candidate__ref_dim_candidate_.aadab3d950,pass,,0.0236
+replay,test.jobpilot22.relationships_fct_process_month_start__month_start__ref_dim_month_.89f3b3692e,pass,,0.0171
+replay,test.jobpilot22.relationships_fct_process_vacancy__vacancy__ref_dim_vacancy_.d9a6acbd0d,pass,,0.0125
+replay,test.jobpilot22.unique_fct_process_trace.47de3560b0,pass,,0.0101
+replay,model.jobpilot22.mart_activity,success,CREATE VIEW,0.0176
+replay,model.jobpilot22.mart_cohort,success,CREATE VIEW,0.0197
+replay,model.jobpilot22.mart_funnel,success,CREATE VIEW,0.0234
+replay,test.jobpilot22.unique_mart_cohort_month_start.2aa9c69c43,pass,,0.0136
+replay,test.jobpilot22.unique_mart_activity_candidate.2c2816c459,pass,,0.033
+replay,test.jobpilot22.not_null_mart_funnel_step.83f414be5b,pass,,0.0527
+replay,test.jobpilot22.paths,pass,,0.0588
+replay,test.jobpilot22.unique_mart_funnel_step.1438848ded,pass,,0.0574

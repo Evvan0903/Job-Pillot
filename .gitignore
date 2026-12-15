@@ -17,3 +17,7 @@ JobPilot_Final_Submission.zip
 .local/
 out/
 data/applications.csv
+v22/warehouse/target/
+v22/warehouse/logs/
+v22/warehouse/.user.yml
+v22/warehouse/dbt_packages/

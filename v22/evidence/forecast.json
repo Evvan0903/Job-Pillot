@@ -1,0 +1,71 @@
+{
+  "series": "JTU000000000000000JOL",
+  "units": "thousands",
+  "months": 154,
+  "validation_winner": "SARIMA",
+  "forecast_month": "2026-11",
+  "next_month": {
+    "Naive": 8176.0,
+    "Seasonal naive": 6591.0,
+    "ARIMA": 7870.070721585921,
+    "SARIMA": 7213.96937988187
+  },
+  "scores": [
+    {
+      "split": "validation",
+      "model": "Naive",
+      "months": 12,
+      "mae": 495.5,
+      "rmse": 544.7511664359548
+    },
+    {
+      "split": "validation",
+      "model": "Seasonal naive",
+      "months": 12,
+      "mae": 665.0833333333335,
+      "rmse": 764.2769458776055
+    },
+    {
+      "split": "validation",
+      "model": "ARIMA",
+      "months": 12,
+      "mae": 401.1472255929388,
+      "rmse": 440.7106665208734
+    },
+    {
+      "split": "validation",
+      "model": "SARIMA",
+      "months": 12,
+      "mae": 220.54186514112794,
+      "rmse": 266.1296245243683
+    },
+    {
+      "split": "test",
+      "model": "Naive",
+      "months": 12,
+      "mae": 731.6666666666666,
+      "rmse": 824.4273770320827
+    },
+    {
+      "split": "test",
+      "model": "Seasonal naive",
+      "months": 12,
+      "mae": 370.0833333333333,
+      "rmse": 424.5722357071095
+    },
+    {
+      "split": "test",
+      "model": "ARIMA",
+      "months": 12,
+      "mae": 597.596494975473,
+      "rmse": 707.9820578814292
+    },
+    {
+      "split": "test",
+      "model": "SARIMA",
+      "months": 12,
+      "mae": 315.55839857020516,
+      "rmse": 383.27318432809665
+    }
+  ]
+}

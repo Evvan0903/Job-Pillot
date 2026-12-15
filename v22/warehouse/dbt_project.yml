@@ -1,0 +1,7 @@
+name: jobpilot22
+version: '1.0'
+config-version: 2
+profile: jobpilot22
+models:
+  jobpilot22:
+    +materialized: view

@@ -1,0 +1,58 @@
+{
+  "Skill coverage": {
+    "settings": {
+      "feature": "skills_coverage",
+      "missing": 0
+    },
+    "sigmoid": [
+      0.010790739843680106,
+      -1.3149016902336046
+    ],
+    "threshold": 0.21166776993938666
+  },
+  "Logistic": {
+    "settings": {
+      "model": "Logistic",
+      "scope": "all",
+      "param": 1.0,
+      "weighted": true,
+      "ap": 0.22588771867176935,
+      "auc": 0.5212243753804278
+    },
+    "sigmoid": [
+      1.0,
+      0.0
+    ],
+    "threshold": 0.43319935766822637
+  },
+  "RF": {
+    "settings": {
+      "model": "RF",
+      "scope": "all",
+      "param": 2,
+      "weighted": false,
+      "ap": 0.22644034702592344,
+      "auc": 0.5158415167081932
+    },
+    "sigmoid": [
+      1.0,
+      0.0
+    ],
+    "threshold": 0.2464365451606757
+  },
+  "XGBoost": {
+    "settings": {
+      "model": "XGBoost",
+      "scope": "all",
+      "param": 2,
+      "weighted": false,
+      "ap": 0.22686630582309344,
+      "auc": 0.5045116846244876
+    },
+    "sigmoid": [
+      1.0,
+      0.0
+    ],
+    "threshold": 0.180703803896904
+  }
+}

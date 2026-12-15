@@ -1,0 +1,62 @@
+test_bad_id (v2.test_db.Replay.test_bad_id) ... ok
+test_fk (v2.test_db.Replay.test_fk) ... ok
+test_mixed (v2.test_db.Replay.test_mixed) ... ok
+test_old_app (v2.test_db.Replay.test_old_app) ... src/ui_helpers.py:295: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  job_id = str(row.get("job_id", f"job-{datetime.utcnow().timestamp()}"))
+ok
+test_pay (v2.test_db.Replay.test_pay) ... ok
+test_real_replay (v2.test_db.Replay.test_real_replay) ... ok
+test_repeat (v2.test_db.Replay.test_repeat) ... ok
+test_rollback (v2.test_db.Replay.test_rollback) ... ok
+test_same_title (v2.test_db.Replay.test_same_title) ... ok
+test_sql_pandas (v2.test_db.Replay.test_sql_pandas) ... ok
+test_update (v2.test_db.Replay.test_update) ... ok
+test_blinded_pool (v2.ml_tests.CurrentRunTest.test_blinded_pool) ... ok
+test_consistent_eligibility (v2.ml_tests.CurrentRunTest.test_consistent_eligibility) ... ok
+test_first_stage_and_retention (v2.ml_tests.DepthTest.test_first_stage_and_retention) ... ok
+test_duplicated_profiles (v2.ml_tests.PilotTest.test_duplicated_profiles) ... ok
+test_incomplete (v2.ml_tests.PilotTest.test_incomplete) ... ok
+test_no_ideal (v2.ml_tests.PilotTest.test_no_ideal) ... ok
+test_null (v2.ml_tests.PilotTest.test_null) ... ok
+test_power (v2.ml_tests.PilotTest.test_power) ... ok
+test_short_list (v2.ml_tests.PilotTest.test_short_list) ... ok
+test_synthetic_classifier_plumbing_only (v2.ml_tests.PilotTest.test_synthetic_classifier_plumbing_only) ... ok
+test_export (v2.dashboard_test.DashboardTests.test_export) ... ok
+test_filters (v2.dashboard_test.DashboardTests.test_filters) ... ok
+test_pay_exclusions (v2.dashboard_test.DashboardTests.test_pay_exclusions) ... ok
+test_posting_grain (v2.dashboard_test.DashboardTests.test_posting_grain) ... ok
+test_cluster (v21.test_sprint.Sprint.test_cluster) ... ok
+test_cv (v21.test_sprint.Sprint.test_cv) ... ok
+test_holdout (v21.test_sprint.Sprint.test_holdout) ... ok
+test_metrics (v21.test_sprint.Sprint.test_metrics) ... ok
+test_ranking_scope (v21.test_sprint.Sprint.test_ranking_scope) ... ok
+test_review (v21.test_sprint.Sprint.test_review) ... ok
+test_target_and_grain (v21.test_sprint.Sprint.test_target_and_grain) ... ok
+test_calibration_direction (v22.ml_tests.RecruitmentValidation.test_calibration_direction) ... ok
+test_exclusion_and_independence (v22.ml_tests.RecruitmentValidation.test_exclusion_and_independence) ... ok
+test_metrics_shap_and_bins (v22.ml_tests.RecruitmentValidation.test_metrics_shap_and_bins) ... ok
+test_search_and_features (v22.ml_tests.RecruitmentValidation.test_search_and_features) ... ok
+test_target_boundaries (v22.ml_tests.RecruitmentValidation.test_target_boundaries) ... ok
+test_banding_order (v22.ab_test.ABTest.test_banding_order) ... ok
+test_contrast_and_sign (v22.ab_test.ABTest.test_contrast_and_sign) ... ok
+test_power_and_ratio (v22.ab_test.ABTest.test_power_and_ratio) ... ok
+test_source_reconciliation (v22.ab_test.ABTest.test_source_reconciliation) ... ok
+test_cohort_fixtures (v22.forecast_test.ForecastTest.test_cohort_fixtures) ... ok
+test_retention_export (v22.forecast_test.ForecastTest.test_retention_export) ... ok
+test_scoring (v22.forecast_test.ForecastTest.test_scoring) ... ok
+test_series_and_decomposition (v22.forecast_test.ForecastTest.test_series_and_decomposition) ... ok
+test_time_isolation (v22.forecast_test.ForecastTest.test_time_isolation) ... ok
+test_callback (v22.test_integration.Integration.test_callback) ... ok
+test_funnel (v22.test_integration.Integration.test_funnel) ... ok
+test_handoffs (v22.test_integration.Integration.test_handoffs) ... ok
+test_sections (v22.test_integration.Integration.test_sections) ... ok
+test_segmentation (v22.test_integration.Integration.test_segmentation) ... ok
+test_warehouse (v22.test_integration.Integration.test_warehouse) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 6.575s
+
+OK
+Mixed replay {'received': 848, 'rejected': 0, 'duplicates': 424, 'inserted': 424, 'updated': 0, 'unchanged': 0}
+Original app returned 6
+Current replay {'received': 10282, 'rejected': 0, 'duplicates': 0, 'inserted': 0, 'updated': 0, 'unchanged': 10282}

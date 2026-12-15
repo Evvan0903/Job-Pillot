@@ -1,0 +1,9 @@
+feature,mean_abs_shap
+expertise_area_jaccard,0.10849898
+contract_type_jaccard,0.056224428
+skills_jaccard,0.04837186
+skills_coverage,0.04612054
+job_category_coverage,0.030994296
+contract_type_coverage,0.02025522
+expertise_area_coverage,0.0052191806
+job_category_jaccard,0.0

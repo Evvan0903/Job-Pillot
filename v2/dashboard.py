@@ -19,6 +19,14 @@ def changed(name):
     return file.stat().st_mtime_ns if file.exists() else None
 
 
+from v22.views import SECTIONS, render
+if (OUT / "v22" / "Research.html").exists():
+    section = st.selectbox("Analysis", ["Hiring snapshot"] + SECTIONS)
+    if section != "Hiring snapshot":
+        st.title(section)
+        render(section)
+        st.stop()
+
 all_rows, ml = load(changed("current.csv"), changed("ml.csv"))
 st.caption(f"JOBPILOT   /   MARKET ANALYTICS     •     LAST COLLECTION   {all_rows.collected_utc.max()} UTC")
 st.title("Hiring snapshot")

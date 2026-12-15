@@ -1,0 +1,69 @@
+{
+  "raw_lines": 541909,
+  "eligible_lines": 380580,
+  "invoices": 17754,
+  "customers": 4297,
+  "cohorts": 12,
+  "by_age": {
+    "0": {
+      "customers": 4297,
+      "active": 4297,
+      "rate": 1.0
+    },
+    "1": {
+      "customers": 3974,
+      "active": 940,
+      "rate": 0.2365374937091092
+    },
+    "2": {
+      "customers": 3616,
+      "active": 901,
+      "rate": 0.2491703539823009
+    },
+    "3": {
+      "customers": 3317,
+      "active": 893,
+      "rate": 0.2692191739523666
+    },
+    "4": {
+      "customers": 3148,
+      "active": 884,
+      "rate": 0.28081321473951715
+    },
+    "5": {
+      "customers": 2960,
+      "active": 857,
+      "rate": 0.28952702702702704
+    },
+    "6": {
+      "customers": 2718,
+      "active": 781,
+      "rate": 0.2873436350257542
+    },
+    "7": {
+      "customers": 2434,
+      "active": 698,
+      "rate": 0.2867707477403451
+    },
+    "8": {
+      "customers": 2134,
+      "active": 658,
+      "rate": 0.3083411433926898
+    },
+    "9": {
+      "customers": 1682,
+      "active": 602,
+      "rate": 0.3579072532699168
+    },
+    "10": {
+      "customers": 1302,
+      "active": 483,
+      "rate": 0.3709677419354839
+    },
+    "11": {
+      "customers": 885,
+      "active": 445,
+      "rate": 0.5028248587570622
+    }
+  }
+}

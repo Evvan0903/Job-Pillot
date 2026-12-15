@@ -1,0 +1,13 @@
+{
+  "study": "JTH retrospective external research, never-fitted and never-scored V2.1 pairs only in final holdout",
+  "target": "Any resume-forwarding, interview or offer date in days 0 through 90 after the earliest recorded application, shortlist or qualification per candidate-job pair. Exclude missing anchors and pre-anchor outcomes.",
+  "fit": ["2018-01-01","2021-04-01"],
+  "calibration": ["2021-07-01","2021-10-01"],
+  "threshold": ["2022-01-01","2022-04-01"],
+  "holdout": ["2022-07-01","2024-01-01"],
+  "rolling_windows": [["2019-07-01","2019-10-01"],["2020-01-01","2020-04-01"],["2020-10-01","2021-04-01"]],
+  "group_rule": "Purge earlier candidate and vacancy IDs seen in any later partition. Reserve 90 days to observe the label before validation. Use only V2.1 train for development. Exclude V2.1 test entirely.",
+  "selection": "Maximize mean fold average precision, then AUC. Compare skill-only and all four manual tag overlaps using train-only median imputation. Logistic C=[0.1,1], RF and XGB depths=[2,5], each with and without inverse class weighting. Fixed 100 trees. No availability flags, demographics, process data or IDs as predictors.",
+  "calibrator": "Increasing sigmoid mapping via constrained slope on a separate calibration set. Keep the raw probability if fitted slope is nonpositive. Baseline skill coverage also calibrated. Optimize F1 on threshold partition.",
+  "metrics": "Primary average precision (step PR-AUC), secondary ROC-AUC, Brier score, precision, recall, F1, confusion counts. TreeSHAP mean absolute raw-margin attribution on held-out XGBoost. No model promotion or fresh population claim."
+}

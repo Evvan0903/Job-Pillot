@@ -1,0 +1,12 @@
+jobpilot22:
+  target: local
+  outputs:
+    local:
+      type: postgres
+      host: "{{ env_var('JP_SOCKET') }}"
+      port: 55437
+      user: jobpilot
+      password: "{{ env_var('JP_DBT_PASSWORD','') }}"
+      dbname: postgres
+      schema: jp22
+      threads: 3

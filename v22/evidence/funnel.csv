@@ -1,0 +1,8 @@
+step,label,reached,recorded,prior_n,apparent_loss,conversion_pct,drop_pct
+0,Process,42288,42288,,,,
+1,Shortlist,37734,37734,42288.0,4554.0,89.23,10.77
+2,Qualification,23006,24235,37734.0,14728.0,60.97,39.03
+3,Resume sent,6060,7118,23006.0,16946.0,26.34,73.66
+4,First interview,2501,2813,6060.0,3559.0,41.27,58.73
+5,Offer,521,899,2501.0,1980.0,20.83,79.17
+6,Accepted,505,857,521.0,16.0,96.93,3.07

@@ -1,0 +1,21 @@
+category,geo,postings,pay_count
+Analytics/BI,Bay Area,44,11
+Analytics/BI,Other,57,0
+Analytics/BI,Other US,77,9
+Analytics/BI,Remote/unspecified,10,0
+Data Science,Bay Area,71,5
+Data Science,Other,16,0
+Data Science,Other US,42,7
+Data Science,Remote/unspecified,9,2
+Data/ML Engineering,Bay Area,23,2
+Data/ML Engineering,Other,16,0
+Data/ML Engineering,Other US,29,7
+Data/ML Engineering,Remote/unspecified,2,0
+ML/AI,Bay Area,308,68
+ML/AI,Other,202,2
+ML/AI,Other US,160,28
+ML/AI,Remote/unspecified,50,0
+Other,Bay Area,2329,527
+Other,Other,3600,13
+Other,Other US,2505,252
+Other,Remote/unspecified,732,9

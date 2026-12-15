@@ -1,4 +1,10 @@
-# JobPilot V2.1 | Recruitment Intelligence & Predictive Analytics
+# JobPilot V2.2 | Recruitment Intelligence & Predictive Analytics
+
+[Results and architecture](v22/README.md) · [Evidence registry](v22/Evidence.md) · [dbt](v22/warehouse) · [Model validation](v22/ML.md) · [A/B analysis](v22/AB.md) · [Forecasts](v22/Forecast.md)
+
+This academic project combines a 10,282-posting market snapshot with independent research studies. The PostgreSQL and dbt workflow processed 42,288 French recruitment trajectories. A rolling US vacancies backtest reduced mean absolute error by 14.73% versus seasonal naive over 12 months. The test suite passed 52 Python checks and 19 dbt tests. Native Tableau and cloud warehouse verification require account access.
+
+## V2.1 | Prior benchmark
 
 [Final methods and results](v21/README.md) · [Model comparison](v21/benchmark21.json) · [Statistics](v21/stats21.json) · [Tableau handoff](v21/Tableau21.csv) · [Tests](v21/tests.txt)
 

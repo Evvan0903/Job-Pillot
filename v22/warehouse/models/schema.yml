@@ -1,0 +1,62 @@
+version: 2
+sources:
+  - name: jth
+    schema: jp22_input
+    tables:
+      - name: traces
+        description: "Pinned JTH Zenodo 21390581. Local pseudonymous process events for noncommercial research."
+models:
+  - name: stg_traces
+    description: "One dated recruitment trajectory per trace ID."
+    columns:
+      - name: trace
+        data_tests: [unique, not_null]
+  - name: int_path
+    description: "Contiguous shortlist path and elapsed days from earliest observed stage."
+  - name: dim_candidate
+    description: "One observed candidate with first observed event."
+    columns:
+      - name: candidate
+        data_tests: [unique, not_null]
+  - name: dim_month
+    description: "Calendar months observed in this archive."
+    columns:
+      - name: month_start
+        data_tests: [unique, not_null]
+  - name: dim_vacancy
+    description: "One observed vacancy."
+    columns:
+      - name: vacancy
+        data_tests: [unique, not_null]
+  - name: fct_process
+    description: "Incremental trajectory fact. Existing IDs are immutable in this archive."
+    columns:
+      - name: trace
+        data_tests: [unique, not_null]
+      - name: candidate
+        data_tests:
+          - relationships:
+              arguments: {to: "ref('dim_candidate')", field: candidate}
+      - name: vacancy
+        data_tests:
+          - relationships:
+              arguments: {to: "ref('dim_vacancy')", field: vacancy}
+      - name: month_start
+        data_tests:
+          - relationships:
+              arguments: {to: "ref('dim_month')", field: month_start}
+  - name: mart_funnel
+    description: "Strict consecutive records versus direct observations at each milestone."
+    columns:
+      - name: step
+        data_tests: [unique, not_null]
+  - name: mart_cohort
+    description: "Full months and observed interviews within 30 days."
+    columns:
+      - name: month_start
+        data_tests: [unique]
+  - name: mart_activity
+    description: "First 90 days of recruiting activity. No sessions inferred."
+    columns:
+      - name: candidate
+        data_tests: [unique]

@@ -1,0 +1,18 @@
+{
+  "timed": 2813,
+  "median_days": 8.0,
+  "p90_days": 24.0,
+  "missing_sent": 73,
+  "missing_interview": 290,
+  "late_entry": 75,
+  "same_day": 568,
+  "k": 4,
+  "n": 3381,
+  "silhouette": 0.6401376583741585,
+  "pca_variance": 0.9267662631061302,
+  "eligible": 24674,
+  "activity_30_89": 1246,
+  "months": 83,
+  "cohort_processes": 41285,
+  "interviews_30": 2625
+}
